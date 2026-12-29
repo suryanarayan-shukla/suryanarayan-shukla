@@ -1,44 +1,64 @@
 
-# Hi, I'm Suryanarayan Shukla 👋
+<!-- PROFILE HEADER -->
 
-### Aspiring Data Analyst | Excel | SQL | Python | Power BI
+<h1 align="center">Hi 👋, I'm Suryanarayan Shukla</h1>
 
-📍 Lucknow, Uttar Pradesh, India
+<h3 align="center">Aspiring Data Analyst | Excel | SQL | Python | Power BI</h3>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github)](https://github.com/suryanarayan-shukla)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Learning+SQL+and+Python;Exploring+Power+BI+and+Excel;Turning+Data+into+Insights" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/suryanarayan-shukla">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/suryanarayan-shukla-190510417/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am an aspiring Data Analyst with a background in Mathematics and a strong interest in Data Analytics and Business Intelligence.
+Hello! I'm **Suryanarayan Shukla**, an aspiring Data Analyst with a background in Mathematics and an interest in Data Analytics, Business Intelligence and Technology.
 
-- 🎓 B.Sc. Mathematics Student
+- 🎓 Pursuing Bachelor of Science (Mathematics)
+- 📍 Lucknow, Uttar Pradesh, India
 - 📊 Interested in Data Analytics & Business Intelligence
 - 🌱 Currently learning SQL, Python and Power BI
-- 💡 Exploring Data Visualization and Business Insights
-- 🎯 Career Goal: Data Analyst
+- 💡 Interested in Data Visualization and Business Insights
+- 🎯 Goal: To become a Professional Data Analyst
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Data Analysis
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### 📊 Data Analysis
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+</p>
 
-### Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### 🐍 Programming
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+</p>
 
-### Visualization
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+### 📈 Data Visualization
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</p>
 
 ---
 
 ## 📚 Currently Learning
 
-- Advanced Excel
-- SQL Queries & Joins
+- Advanced Excel & Data Reporting
+- SQL Queries, Joins & Aggregations
 - Python for Data Analysis
 - Pandas & NumPy
 - Power BI Dashboard Development
@@ -46,33 +66,48 @@ I am an aspiring Data Analyst with a background in Mathematics and a strong inte
 
 ---
 
-## 📂 Featured Projects
+## 📂 Projects
 
-| Project | Technology |
-|---|---|
-| Sales Data Analysis | Excel |
-| Employee Database Analysis | SQL |
-| Student Performance Analysis | Python |
-| Sales Dashboard | Power BI |
+I am currently learning and building my Data Analytics portfolio.
 
-*Project repositories will be added as I complete them.*
+| Project | Technology | Status |
+|---|---|---|
+| Sales Data Analysis | Excel | Planned |
+| Employee Database Analysis | SQL | Planned |
+| Student Performance Analysis | Python | Planned |
+| Sales Dashboard | Power BI | Planned |
+
+*Project links will be added as I complete them.*
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=suryanarayan-shukla&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=suryanarayan-shukla&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=suryanarayan-shukla&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryanarayan-shukla&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/suryanarayan-shukla)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+<p align="left">
+  <a href="https://www.linkedin.com/in/suryanarayan-shukla-190510417/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/suryanarayan-shukla">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
-⭐ Thank you for visiting my profile!
+<h3 align="center">⭐ Thanks for visiting my GitHub Profile!</h3>
+
+<p align="center">
+  <i>Learning every day, improving every day.</i>
+</p>
