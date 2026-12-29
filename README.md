@@ -5,54 +5,57 @@
 
 📍 Lucknow, Uttar Pradesh, India
 
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github)](https://github.com/suryanarayan-shukla)
+
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm Suryanarayan Shukla, an aspiring Data Analyst
-passionate about Data Analytics, Business Intelligence
-and Technology.
+I am an aspiring Data Analyst with a background in Mathematics and a strong interest in Data Analytics and Business Intelligence.
 
 - 🎓 B.Sc. Mathematics Student
 - 📊 Interested in Data Analytics & Business Intelligence
 - 🌱 Currently learning SQL, Python and Power BI
 - 💡 Exploring Data Visualization and Business Insights
-- 🎯 Goal: Become a Professional Data Analyst
+- 🎯 Career Goal: Data Analyst
 
 ---
 
 ## 🛠️ Technical Skills
 
-<p>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</p>
+### Data Analysis
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Visualization
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ---
 
-## 📚 My Learning Journey
+## 📚 Currently Learning
 
 - Advanced Excel
-- SQL Queries & Database Management
+- SQL Queries & Joins
 - Python for Data Analysis
 - Pandas & NumPy
-- Power BI Dashboards
+- Power BI Dashboard Development
 - Data Cleaning & Visualization
 
 ---
 
-## 📂 My Projects
+## 📂 Featured Projects
 
-| Project | Tools |
+| Project | Technology |
 |---|---|
 | Sales Data Analysis | Excel |
 | Employee Database Analysis | SQL |
 | Student Performance Analysis | Python |
 | Sales Dashboard | Power BI |
 
-*Projects will be added as I complete them.*
+*Project repositories will be added as I complete them.*
 
 ---
 
@@ -66,10 +69,10 @@ and Technology.
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/suryanarayan-shukla)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
 ---
 
-### ⭐ Thanks for visiting my GitHub Profile!
+⭐ Thank you for visiting my profile!
